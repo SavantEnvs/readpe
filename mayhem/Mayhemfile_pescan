@@ -1,0 +1,9 @@
+project: savantenvs/readpe
+target: pescan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pescan/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/afl/bin/pescan -v @@
+    afl: true
+    timeout: 10

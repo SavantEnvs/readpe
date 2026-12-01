@@ -1,0 +1,9 @@
+project: savantenvs/readpe
+target: peres
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/peres/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/afl/bin/peres -i -l -s -v @@
+    afl: true
+    timeout: 10

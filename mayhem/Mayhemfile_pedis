@@ -1,0 +1,9 @@
+project: savantenvs/readpe
+target: pedis
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pedis/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/afl/bin/pedis -e @@
+    afl: true
+    timeout: 10

@@ -1,0 +1,8 @@
+project: savantenvs/readpe
+target: libpe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/libpe/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_libpe
+    libfuzzer: true

@@ -1,0 +1,9 @@
+project: savantenvs/readpe
+target: pepack
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pepack/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/afl/bin/pepack @@
+    afl: true
+    timeout: 10

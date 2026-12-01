@@ -1,0 +1,9 @@
+project: savantenvs/readpe
+target: pestr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pestr/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/afl/bin/pestr -s -o @@
+    afl: true
+    timeout: 10
